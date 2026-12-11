@@ -52,9 +52,9 @@ for i in range(n):
 ```
 
 ## Output:
-![gaussian elimination]()
+<img width="510" height="822" alt="image" src="https://github.com/user-attachments/assets/ceda54b4-11e7-4af6-852c-1aaca37f604c" />
 
-<img width="645" height="562" alt="image" src="https://github.com/user-attachments/assets/d136f24d-b012-4749-8e81-98450d34e915" />
+
 
 ## Result:
 Thus the program to find the solution of a matrix using Gaussian Elimination is written and verified using python programming.
